@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>
+        ROCK <br>
+        PAPER <br>
+        SCISSORS
+      </h1>
+
+      <div class="score-box">
+        <p>SCORE</p>
+        <h2 id="score">0</h2>
+      </div>
+    </div>
+
+    <div class="game">
+      <div class="choice" data-choice="paper">
+        <img src="icon-paper.svg">
+      </div>
+
+      <div class="choice" data-choice="scissors">
+        <img src="icon-scissors.svg">
+      </div>
+
+      <div class="choice" data-choice="rock">
+        <img src="icon-rock.svg">
+      </div>
+    </div>
+
+    <div class="result hidden" id="resultBox">
+      <h2 id="resultText"></h2>
+      <button onclick="playAgain()">PLAY AGAIN</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
